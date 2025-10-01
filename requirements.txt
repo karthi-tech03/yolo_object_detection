@@ -1,0 +1,11 @@
+mysql-connector-python
+python-dotenv
+torch
+ultralytics
+Flask
+flask-cors
+Pillow
+opencv-python
+gitpython
+setuptools
+waitress
